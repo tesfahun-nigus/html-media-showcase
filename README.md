@@ -2,17 +2,17 @@
 
 ## Description
 
-A semantic HTML media showcase page featuring selected images, audio, video, and embedded content related to Ethiopian culture and heritage.
+A semantic HTML5 media showcase page featuring selected images, audio, video, and embedded content related to Ethiopian culture and heritage.
 
-This project was built to practice HTML5 media elements, semantic structure, accessible images, captions, and embedding external content.
+This project was built to practice HTML5 media elements, semantic structure, accessible image descriptions, captions, and embedding external content.
 
 ## Features
 
 - Ethiopian culture and heritage images
-- Image descriptions using meaningful `alt` text
+- Meaningful `alt` text for images
 - Image captions using `<figure>` and `<figcaption>`
-- Audio player using `<audio>` and `<source>`
-- Video player using `<video>` and `<source>`
+- Audio playback using `<audio>` and `<source>`
+- Video playback using `<video>` and `<source>`
 - Embedded YouTube content using `<iframe>`
 - Descriptive text for media content
 - Semantic HTML structure
@@ -24,26 +24,23 @@ This project was built to practice HTML5 media elements, semantic structure, acc
 
 ## HTML Concepts Practiced
 
-- Semantic elements
+- Semantic HTML
 - Headings and paragraphs
-- `<figure>`
-- `<figcaption>`
-- `<img>`
-- `<audio>`
-- `<video>`
-- `<source>`
+- `<figure>` and `<figcaption>`
+- `<img>` and `alt` attributes
+- `<audio>` and `<source>`
+- `<video>` and `<source>`
 - `<iframe>`
 - `<header>`
 - `<main>`
 - `<section>`
 - `<article>`
 - `<footer>`
-- `alt` attributes
 - HTML metadata
 
 ## Media Content
 
-The page includes several categories of Ethiopian cultural content:
+The page includes several categories of Ethiopian cultural content.
 
 ### Images
 
@@ -62,6 +59,8 @@ An instrumental Ethiopian national anthem recording.
 
 An aerial view of Addis Ababa, Ethiopia.
 
+> The video file is kept locally and excluded from the Git repository because of its large file size.
+
 ### Embedded Content
 
 A YouTube video about the Battle of Adwa.
@@ -72,6 +71,8 @@ A YouTube video about the Battle of Adwa.
 Media-Showcase/
 │
 ├── index.html
+├── README.md
+├── .gitignore
 │
 ├── images/
 │   ├── Meskel-festival-in-Ethiopia_01.jpg
@@ -81,10 +82,8 @@ Media-Showcase/
 │   ├── Buna_ceremony.jpg
 │   └── Habesha_woman-b.jpg
 │
-├── Audio/
-│   └── Ethiopia_Ethiopia_Ethiopia_be_first_(instrumental).ogg
-│
-├── video/
-│   └── Addis_Ababa_from_the_air_-_Ethiopia_-_2018_7_30.webm
-│
-└── README.md
+└── Audio/
+    └── Ethiopia_Ethiopia_Ethiopia_be_first_(instrumental).ogg
+```
+
+The local `video/` directory is excluded from version control through `.gitignore`.
